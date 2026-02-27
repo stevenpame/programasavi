@@ -1,0 +1,67 @@
+/* ============================= */
+/* CONTENEDOR PRINCIPAL */
+/* ============================= */
+
+.contenido {
+  padding: 40px;
+  margin-left: 300px;
+}
+
+/* ============================= */
+/* FORMULARIO PROFESIONAL */
+/* ============================= */
+
+.formulario {
+  max-width: 500px;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  background: white;
+  padding: 30px;
+  border-radius: 12px;
+  box-shadow: 0 5px 20px rgba(0,0,0,0.05);
+}
+
+/* Inputs */
+.formulario input,
+.formulario select,
+.formulario textarea {
+  padding: 10px;
+  border-radius: 8px;
+  border: 1px solid #dcdcdc;
+  font-size: 14px;
+  transition: border 0.2s ease;
+}
+
+.formulario input:focus,
+.formulario select:focus,
+.formulario textarea:focus {
+  outline: none;
+  border-color: #00324D;
+}
+
+/* Botones */
+.formulario button {
+  padding: 10px;
+  border-radius: 8px;
+  border: none;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.formulario button:first-of-type {
+  background: #00324D;
+  color: white;
+}
+
+.formulario button:first-of-type:hover {
+  background: #01456b;
+}
+
+.formulario button:last-of-type {
+  background: #f2f2f2;
+}
+
+.formulario button:last-of-type:hover {
+  background: #e4e4e4;
+}
